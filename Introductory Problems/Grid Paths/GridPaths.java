@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
  
-public class GridPathsVedantKokate {
+public class GridPaths {
 	static boolean[][] v = new boolean[9][9];
 	static char[] s;
 	static int ans=0;
