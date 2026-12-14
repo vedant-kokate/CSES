@@ -2,7 +2,7 @@
 
 My solutions to the [CSES Problem Set](https://cses.fi/problemset/), a well-known collection of competitive-programming problems that work through the core algorithms and data structures one topic at a time.
 
-**137 problems solved**, mostly in Python, with some also written in Rust, Ruby and Java.
+**137 problems solved**, mostly in Python, with some also written in Rust, Ruby, and Java.
 
 | Section | Solved |
 | --- | ---: |
